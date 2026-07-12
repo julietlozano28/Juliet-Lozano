@@ -1,5 +1,5 @@
-<h1 align="center">Hola, soy Juliet Dalila Lozano Rafael 👋</h1>
-<h3 align="center">Estudiante de segundo semestre en la Universidad Veracruzana</h3>
+<h1 align="center">Juliet Dalila Lozano Rafael</h1>
+<h3 align="center">Estudiante de Maestría en Inteligencia Artificial</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/juliet-dalila-lozano-rafael-73a800208/">
@@ -14,7 +14,7 @@
 
 ### Sobre mí
 
-Estudiante enfocada en inteligencia artificial y análisis de datos, con interés particular en aprendizaje automático, estadística aplicada y visión por computadora. Proactiva y orientada a proyectos de investigación.
+Estudiante enfocada en inteligencia artificial y análisis de datos, con interés particular en aprendizaje automático, visión por computadora y robótica. Orientada a proyectos de investigación.
 
 ---
 
